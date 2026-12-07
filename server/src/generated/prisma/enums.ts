@@ -9,7 +9,9 @@
 * 🟢 You can import this file directly.
 */
 
+export const MovementType = {
+  STOCK_IN: 'STOCK_IN',
+  STOCK_OUT: 'STOCK_OUT'
+} as const
 
-
-// This file is empty because there are no enums in the schema.
-export {}
+export type MovementType = (typeof MovementType)[keyof typeof MovementType]

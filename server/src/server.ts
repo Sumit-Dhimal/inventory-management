@@ -32,9 +32,11 @@ app.get("/", (req, res) => {
 //     }
 // })
 
-app.get("/error", (req, res, next) => {
-    next(new Error("Something went wrong (error testing)!"));
-});
+
+// Test error
+// app.get("/error", (req, res, next) => {
+//     next(new Error("Something went wrong (error testing)!"));
+// });
 
 const PORT = process.env.PORT;
 app.listen(PORT, () => {
