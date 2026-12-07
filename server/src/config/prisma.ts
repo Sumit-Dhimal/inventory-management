@@ -13,6 +13,8 @@ const adapter = new PrismaPg({
     connectionString,
 })
 
-export const prisma = new PrismaClient({
+const prisma = new PrismaClient({
     adapter,
 });
+
+export default prisma;
